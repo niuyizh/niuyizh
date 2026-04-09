@@ -12,9 +12,8 @@ Here are some ideas to get you started:
 👯 I’m looking to collaborate on ...
 
 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=小牛同学祝您今天开心，万事顺利!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=小牛同学祝您天天开心，万事顺利!)](https://git.io/typing-svg)
 
-cv:[niuyzh_cv_en.pdf](https://github.com/user-attachments/files/26573214/niuyzh_cv_en.pdf)
 
 🔭 I’m currently working on Sun Yat-sen University
 
